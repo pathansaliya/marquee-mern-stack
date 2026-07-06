@@ -1,0 +1,36 @@
+compiler+ interpreter==JIT(just in time)
+literals are values that are assigned in a variable
+v8 engine is a compiler that is used in javascript available in browser
+if we want to run on server we need to install node.js
+M->js , E->JS,R-Html,css javascript,N->js
+browser architecture
+variables declared with var keyword moved to the top of scope but initializes as undefined
+function declaration are fully hoisted
+using let in hoisting ->refernce ereror
+using var in hoising -> undefined
+1. var
+Features
+Function-scoped (or global if declared outside a function).
+Can be re-declared.
+Can be re-assigned.
+Hoisted and initialized with undefined
+Recommended for variables whose value changes.
+//reference error
+2. let
+Recommended for variables whose value changes.
+//syntax error
+Features
+Block-scoped.
+Can be re-assigned.
+Cannot be re-declared in the same scope.
+Hoisted but not initialized (Temporal Dead Zone).
+
+3. const
+Use when the value should not change.
+
+Features
+Block-scoped.
+Cannot be re-assigned. //type error
+Cannot be re-declared.
+Must be initialized during declaration.
+Hoisted but in the Temporal Dead Zone.
