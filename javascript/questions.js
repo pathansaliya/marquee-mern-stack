@@ -130,30 +130,51 @@ const students = [
     ],
   },
 ];
-function BasicStudentDetails(students){
-    let result=[]
-    for(let i=0;i<students.length;i++){
-        let student={
-            name:students[i].name,
-            email:students[i].email,
-            phone:students[i].phone
-        }
-        result.push(student)
-    }
-    return result;
-}
-let arr=BasicStudentDetails(students)
-arr.forEach(student => {
-    console.log(student);
-});
+// function BasicStudentDetails(students){
+//     let result=[]
+//     for(let i=0;i<students.length;i++){
+//         let student={
+//             name:students[i].name,
+//             email:students[i].email,
+//             phone:students[i].phone
+//         }
+//         result.push(student)
+//     }
+//     return result;
+// }
+// let arr=BasicStudentDetails(students)
+// arr.forEach(student => {
+//     console.log(student);
+// });
 
-let marks=[89,32,56,67,87]
-const sum=marks.reduce((acc,currValue)=> acc+currValue
-,0)
-function getPercentage(sum){
-    const percent=(sum/500)*100
-    console.log(percent)
-}
-getPercentage(sum)
+// let marks=[89,32,56,67,87]
+// const sum=marks.reduce((acc,currValue)=> acc+currValue
+// ,0)
+// function getPercentage(sum){
+//     const percent=(sum/500)*100
+//     console.log(percent)
+// }
+// getPercentage(sum)
 
 // what is template literal 
+// function sendEmail(student){
+//   const template=`
+//   To: ${students.name}
+//   from: ${}`
+// }
+let arr=[];
+
+for(let i=0;i<students.length;i++){
+  let sum=0;
+  for(let j=0;j<students[i].examScore.length;j++){
+  sum+=students[i].examScore[j].marks
+  }
+  arr[i]=sum
+}
+let max=0;
+for(let i=0;i<arr.length;i++){
+  if(arr[i]>max){
+    max=arr[i]
+  }
+}
+console.log(max)
