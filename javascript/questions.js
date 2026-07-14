@@ -178,3 +178,21 @@ for(let i=0;i<arr.length;i++){
   }
 }
 console.log(max)
+
+//using foreach and reduce
+// let arrayOfMarks=students.map((student)=>
+// student.examScore.reduce((acc,curr)=>currmarks+acc,0))
+
+
+// console.log(Object.entries(students[0]))
+// console.log(Object.keys(students[0]))
+// console.log(Object.values(students[0]))
+// console.log(students.slice(2,4))
+
+
+//return all the student who are in bca course ... create a function that accepts coursename and return result
+function course(courseName){
+let val=students.filter((item)=>students.course===courseName)
+}
+course('BCA')
+console.log(val)
