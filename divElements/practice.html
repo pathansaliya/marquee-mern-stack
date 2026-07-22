@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul id="fruits"></ul>
+    <script>
+        let arr=["apple","mango","banana"]
+        let list=document.getElementById('fruits')
+        arr.forEach((ele)=>{
+            let item=document.createElement('li')
+            item.innerText=ele
+            list.appendChild(item)
+        })
+        console.log(list)
+        //After method
+        let h4=document.createElement('h4')
+        h4.innerText="This is heading"
+        list.after(h4)
+    </script>
+</body>
+</html>
