@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Video Format</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Intro Video -->
+
+    <video id="introVideo" autoplay muted playsinline>
+
+        <source
+            src="https://studionamma.vercel.app/videos/16-9_light-hd.mp4"
+            type="video/mp4"
+        >
+
+    </video>
+
+
+    <!-- Internal JavaScript -->
+
+    <script>
+        const video = document.getElementById("introVideo");
+
+        video.addEventListener("ended", () => {
+
+            console.log("VIDEO ENDED");
+
+            window.location.href = "home.html";
+
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -7,14 +8,26 @@
 body {
     height: 100vh;
     width: 100vw;
+
     background-color: rgb(249, 245, 240);
     color: black;
-    transition: background-color 0.4s ease, color 0.4s ease;
+
+    transition:
+        background-color 0.4s ease,
+        color 0.4s ease;
 }
 
 body.dark {
     background-color: #111;
     color: white;
+}
+
+
+/* ================= NAVBAR ================= */
+
+.nav-top {
+    position: relative;
+    z-index: 1000;
 }
 
 .nav-top-left {
@@ -31,41 +44,109 @@ body.dark {
 #menu {
     cursor: pointer;
 }
-#mode{
-    background-color: red;
-}
+
+
+/* ================= HERO ================= */
 
 #sec1 {
     height: 90%;
     width: 100%;
+
+    position: relative;
+    z-index: 1;
 }
 
 #sec1 h1 {
     font-size: 180px;
+
     font-family: Arial, Helvetica, sans-serif;
+
     font-weight: 600;
+
     text-align: center;
+
     line-height: 0.85;
+
     letter-spacing: -14px;
 }
+
+
+/* ================= FOLLOWING CARD ================= */
 
 .card {
     height: 350px;
     width: 300px;
+
     border-radius: 10px;
+
     background-color: aqua;
+
     position: fixed;
+
     left: 0;
     top: 0;
+
     opacity: 0;
+
+    /*
+       VERY IMPORTANT
+
+       The video follows the mouse,
+       but it should NEVER receive
+       mouse events.
+    */
     pointer-events: none;
+
     z-index: 100;
+
     transition: opacity 0.2s ease;
 }
 
-.card img {
+.card video {
     height: 350px;
     width: 300px;
+
     border-radius: 10px;
+
     object-fit: cover;
+
+    pointer-events: none;
+}
+#open-page {
+    width: 100vw;
+    height: 100vh;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+
+
+
+.left-menu {
+    position: absolute;
+
+    left: 15px;
+    top: 40px;
+
+    width: 55%;
+}
+
+
+
+.right-menu {
+    position: absolute;
+
+    left: 64%;
+    top: 245px;
+
+    width: 55%;
+}
+.open-services{
+    font-size: 140px;
+    font-weight: 1000px;
+    font-family:Arial, Helvetica, sans-serif;
+    line-height: 0.90;
+    letter-spacing: -10px;
 }

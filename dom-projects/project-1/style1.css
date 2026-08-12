@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#animated-cursor{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px;
+}
+.card{
+     height: 350px;
+    width: 300px;
+    border-radius: 10px;
+    background-color: aqua;
+}

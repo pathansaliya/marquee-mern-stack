@@ -1,0 +1,115 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+
+    background-color: rgb(249, 245, 240);
+    color: black;
+
+    transition:
+        background-color 0.4s ease,
+        color 0.4s ease;
+}
+
+body.dark {
+    background-color: #111;
+    color: white;
+}
+
+
+/* ================= NAVBAR ================= */
+
+.nav-top {
+    position: relative;
+    z-index: 1000;
+}
+
+.nav-top-left {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-top-left p {
+    margin: 10px;
+}
+
+#mode,
+#menu {
+    cursor: pointer;
+}
+
+
+/* ================= HERO ================= */
+
+#sec1 {
+    height: 90%;
+    width: 100%;
+
+    position: relative;
+    z-index: 1;
+}
+
+#sec1 h1 {
+    font-size: 180px;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-weight: 600;
+
+    text-align: center;
+
+    line-height: 0.85;
+
+    letter-spacing: -14px;
+}
+
+
+/* ================= FOLLOWING CARD ================= */
+
+.card {
+    height: 350px;
+    width: 300px;
+
+    border-radius: 10px;
+
+    background-color: aqua;
+
+    position: fixed;
+
+    left: 0;
+    top: 0;
+
+    opacity: 0;
+
+    /*
+       VERY IMPORTANT
+
+       The video follows the mouse,
+       but it should NEVER receive
+       mouse events.
+    */
+    pointer-events: none;
+
+    z-index: 100;
+
+    transition: opacity 0.2s ease;
+}
+
+.card video {
+    height: 350px;
+    width: 300px;
+
+    border-radius: 10px;
+
+    object-fit: cover;
+
+    pointer-events: none;
+}
+
