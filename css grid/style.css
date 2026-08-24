@@ -9,10 +9,8 @@
     height: 500px;
     margin: 20px auto;
     display: grid;
-
     grid-template-columns: repeat(2, 1fr);
     grid-template-rows: repeat(4, 1fr); /* 8 items = 4 rows × 2 cols */
-
     gap: 20px;
     background-color: beige;
     padding: 20px;
