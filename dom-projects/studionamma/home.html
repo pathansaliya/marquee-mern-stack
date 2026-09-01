@@ -8,19 +8,16 @@
 
     <title>Studio Namma</title>
 
-    <!-- Your CSS -->
     <link rel="stylesheet" href="style.css">
 
-    <!-- AOS CSS -->
     <link
         rel="stylesheet"
-        href="https://unpkg.com/aos@2.3.1/dist/aos.css"
-    >
+        href="https://unpkg.com/aos@2.3.1/dist/aos.css">
 </head>
 
 <body>
 
-    
+    <!-- NAVBAR -->
     <nav class="nav-top">
 
         <div class="nav-top-left">
@@ -38,50 +35,145 @@
     </nav>
 
 
-    <!-- HERO SECTION -->
-    <section id="sec1">
+    <!-- HOME PAGE -->
+    <main id="home-page">
 
-        <h1
-            data-aos="fade-up"
-            data-aos-duration="3000"
-        >
-            <b>WE THINK CRAFT AND DESIGN</b>
-        </h1>
+        <!-- HERO SECTION -->
+        <section id="sec1">
+
+            <h1
+                data-aos="fade-up"
+                data-aos-duration="3000">
+                <b>WE THINK CRAFT AND DESIGN</b>
+            </h1>
+
+        </section>
+
+
+        <!-- MOUSE FOLLOWING VIDEO -->
+        <div id="animated-cursor">
+
+            <div class="card">
+
+                <video
+                    id="introVideo"
+                    autoplay
+                    muted>
+
+                    <source
+                        src="https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985%2F68dfa4ffe42ad829f9d5bd31_Home-Hero-lightV5-transcode.mp4"
+                        type="video/mp4">
+
+                </video>
+
+            </div>
+
+        </div>
+
+
+        <!-- PAGE 2 -->
+        <section class="page2">
+
+            <iframe
+                src="https://player.vimeo.com/video/1127104834?background=1&badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&muted=1&loop=1"
+                frameborder="0"
+                allow="autoplay; fullscreen; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+
+        </section>
+
+    </main>
+
+
+    <!-- OPEN MENU PAGE -->
+    <section id="open-page">
+
+        <div class="left-menu">
+
+            <div class="open-services"><b>HOME</b></div>
+            <div class="open-services"><b>WORK</b></div>
+            <div class="open-services"><b>SERVICES</b></div>
+            <div class="open-services"><b>APPROACH</b></div>
+
+        </div>
+
+        <div class="right-menu">
+
+            <div class="open-services"><b>STUDIO</b></div>
+            <div class="open-services"><b>PLANS</b></div>
+            <div class="open-services"><b>NEWS</b></div>
+
+        </div>
 
     </section>
-    <div id="animated-cursor">
+    <!-- <section id="contact-page">
 
-        <div class="card">
+    <p id="close">CLOSE</p>
 
-            <video
-                id="introVideo"
-                autoplay
-                muted
-            >
-            <source
-                    src="https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985%2F68dfa4ffe42ad829f9d5bd31_Home-Hero-lightV5-transcode.mp4"
-                    type="video/mp4"
-                >
-            </video>
+    <div class="contact-heading">
+
+        <div class="heading-line">
+            <h1>LET'S WORK</h1>
+        </div>
+
+        <div class="heading-line">
+
+            <img src="person.jpg" alt="person">
+
+            <h1>TOGETHER</h1>
 
         </div>
 
     </div>
-    <section class="page2">
 
-    <iframe
-        src="https://player.vimeo.com/video/1127104834?background=1&badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&muted=1&loop=1"
-        frameborder="0"
-        allow="autoplay; fullscreen; picture-in-picture"
-        allowfullscreen>
-    </iframe>
 
-</section>
+    <div class="contact-info">
+
+        <div class="info-row">
+            <p class="label">NAME</p>
+            <p class="value">CHUCK NORRIS</p>
+        </div>
+
+        <div class="info-row">
+            <p class="label">EMAIL</p>
+            <p class="value">WALKER@TEXAS-RANGERS.COM</p>
+        </div>
+
+        <div class="info-row">
+            <p class="label">PHONE</p>
+            <p class="value">XX XXX XXX XXX</p>
+        </div>
+
+        <div class="info-row">
+            <p class="label">INTEREST</p>
+
+            <div class="interests">
+                <span>DESIGN</span>
+                <span>WEBFLOW DEVELOPMENT</span>
+                <span>FULL PACKAGE</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section> -->
+
+<!-- TODO: Playground -->
+     <div id="playground">
+      <h1 id="playground-heading">Playground
+            <span id="playground-item">PORTFOLIO</span>
+      </h1>
+     </div>
+
+    <!-- AOS -->
     <script
         src="https://unpkg.com/aos@2.3.1/dist/aos.js">
     </script>
 
-<script src="script.js"></script>
+    <!-- YOUR JS -->
+    <script src="script.js"></script>
 
 </body>
 
