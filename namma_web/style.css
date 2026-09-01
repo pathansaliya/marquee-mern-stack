@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 * {
   margin: 0;
   padding: 0;
@@ -367,3 +369,41 @@ input {
   /* transition: all 0.2s ease-in; */
   transition: all linear 0.2s;
 }
+#images {
+    margin-top: 50px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.image-content {
+    height: 500px;
+    width: 45%;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+}
+
+.image-content img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    transition: filter 0.3s ease;
+}
+
+.image-content video {
+    position: absolute;
+    width: 60%;
+    height: 60%;
+    object-fit: cover;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: none;
+    z-index: 2;
+    border-radius: 10px;
+}
+

@@ -256,3 +256,22 @@ playgroundHeading.addEventListener('mouseleave', (e) => {
 playgroundHeading.addEventListener('mouseenter', (e) => {
   document.getElementById('playground-item').style.display = 'block';
 });
+
+const cards = document.querySelectorAll(".image-content");
+cards.forEach((card) => {
+    const image = card.querySelector("img");
+    const video = card.querySelector("video");
+    image.addEventListener("mouseenter", () => {
+    image.style.filter = "blur(8px)";
+    video.style.display = "block";
+    video.play();
+    });
+
+    card.addEventListener("mouseleave", () => {
+        video.pause();
+        video.currentTime = 0;
+        video.style.display = "none";
+        image.style.filter = "none";
+    });
+});
+
